@@ -1,0 +1,109 @@
+# Everything about you that is not a project or research entry. Edit and commit.
+name: Denys Ntwaritaganzwa
+title: AI Engineer & Researcher
+statement: Building intelligent systems at the intersection of artificial intelligence, physics and software engineering.
+location: Kigali, Rwanda
+email: dntwarit@andrew.cmu.edu
+github: https://github.com/dntwaritag
+linkedin: https://www.linkedin.com/in/denys-n-901194230/
+now:
+  - MS Engineering AI, Carnegie Mellon University Africa
+  - Data Engineering Apprentice, AmaliTech
+  - AWS Certified Cloud Practitioner and KCNA
+# Public address, used for link previews and search engines. The GitHub deploy fills in the real one by itself.
+siteUrl: https://dntwaritag.github.io
+
+about:
+  - I trained in physics before I trained models. My physics degree, in atmospheric and climate science, taught me to work with noisy measurements and to ask what a result can actually support.
+  - I studied software engineering alongside it, and I am now a master's student in Engineering Artificial Intelligence at Carnegie Mellon University Africa.
+  - I build machine learning systems that read physical sensors, explain their predictions and run on small hardware, and I plan to help build AI research capacity in Rwanda.
+  - That mix shapes how I work. I check for data leakage, report the spread as well as the best score, and build the system around the model so other people can use it.
+
+interests:
+  - Physics-informed, uncertainty-aware machine learning for sensing and edge devices
+  - Confidence calibration and reliability of language models
+  - Multilingual and low-resource NLP, including Kinyarwanda
+  - Applied machine learning for health and agriculture
+
+education:
+  - school: Carnegie Mellon University Africa
+    degree: MS in Engineering Artificial Intelligence
+    dates: August 2025 to May 2027 (expected)
+    note: Machine learning, data-driven systems, and AI for scientific and engineering problems.
+  - school: African Leadership University
+    degree: BSc (Hons) Software Engineering, First Class
+    dates: January 2023 to July 2026
+    note: Software design, data management and digital systems.
+  - school: University of Rwanda, College of Science and Technology
+    degree: BSc (Hons) Physics, Atmospheric and Climate Science
+    dates: April 2021 to October 2024
+    note: Climate modelling, environmental data analysis and programming for atmospheric sciences.
+
+experience:
+  - role: Data Engineering Apprentice
+    org: AmaliTech, Kigali
+    dates: June 2026 to present
+    points:
+      - Full-time apprenticeship of about six months with training and project work in data engineering.
+  - role: Machine Learning Researcher and Developer (capstone)
+    org: SoSens soil monitoring project, African Leadership University
+    dates: November 2024 to December 2025
+    points:
+      - Built a sensor-to-SMS system with ESP32 and Arduino data ingestion, a FastAPI service and PostgreSQL.
+      - Tested 216 random forest configurations with cross-validation and explained predictions with SHAP.
+  - role: Research Intern, Education Office
+    org: USAID Rwanda, U.S. Embassy Kigali
+    dates: May 2024 to February 2025
+    points:
+      - Supported knowledge management, communications and quarterly implementing partner meetings.
+      - Contributed data analysis, briefs and presentations, including for USAID in Washington.
+  - role: Intern
+    org: Rwanda Meteorology Agency
+    dates: March to April 2024
+    points:
+      - Practical training in weather forecasting, climate modelling and environmental monitoring.
+  - role: Climate Advocate
+    org: FXB International (remote)
+    dates: January to May 2024
+    points:
+      - Studied climate science and policy with an international cohort and mentors.
+
+leadership:
+  - role: General Secretary
+    org: Rwanda Young Generation in Nuclear
+    dates: October 2025 to present
+  - role: Rwanda Climate Ambassador
+    org: FXB International
+    dates: June 2024 to present
+  - role: Strategic Partnerships Development Manager
+    org: AIESEC in Rwanda
+    dates: September 2022 to August 2024
+  - role: Student Representative
+    org: University of Rwanda
+    dates: April 2021 to April 2024
+  - role: Trainee, Train-the-Trainers scientific programme
+    org: LETI, Obninsk, Russia
+    dates: June to July 2025
+  - role: Participant, 8th African School of Physics
+    org: Marrakesh, Morocco
+    dates: June to July 2024
+
+certifications:
+  - AWS Certified Cloud Practitioner, Amazon Web Services, October 2026
+  - "KCNA: Kubernetes and Cloud Native Associate, The Linux Foundation, August 2025"
+  - Tools for Data Science, IBM, June 2023
+  - Certificate of Recognition, Finnish Meteorological Institute, November 2023
+
+skills:
+  Machine learning and AI: [Logistic regression, SVM, Random forest, XGBoost, LightGBM, SHAP, Calibration, Cross-validation, scikit-learn]
+  Language models: [LLM evaluation, Reward function design, Retrieval-augmented generation, Transformer fine-tuning, Cross-lingual evaluation]
+  Scientific computing and mathematics: [Convex optimisation (CVXPY), Statistical learning theory, Probabilistic modelling, Time-series analysis]
+  Data and statistics: [Python, NumPy, pandas, SQL, Spark, Apache Airflow, Kafka]
+  Sensing and embedded systems: [ESP32, Arduino, Sensor data acquisition]
+  Software engineering: [FastAPI, React, TypeScript, PostgreSQL, MySQL, REST APIs, Testing, Git, Linux]
+  Cloud and deployment: [Docker, Kubernetes, AWS Lambda and API Gateway, GitHub Actions]
+
+languages:
+  - Kinyarwanda (native)
+  - English (proficient)
+  - Russian (basic)
