@@ -123,6 +123,8 @@ export default function Home() {
         </dl>
         <h3 className="sub">Certifications and training</h3>
         <ul className="plain">{profile.certifications.map((c) => <li key={c}>{c}</li>)}</ul>
+        <h3 className="sub">Recognition</h3>
+        <ul className="plain">{profile.recognition.map((c) => <li key={c}>{c}</li>)}</ul>
         <h3 className="sub">Leadership</h3>
         <Roles items={profile.leadership} />
         <h3 className="sub">Languages</h3>
@@ -135,7 +137,8 @@ export default function Home() {
         <p className="actions">
           <a href={profile.github}>GitHub</a>
           <a href={profile.linkedin}>LinkedIn</a>
-          <a href={asset("/cv.pdf")} download>Download CV</a>
+          <a href={asset("/cv.pdf")} download>CV, US letter</a>
+          <a href={asset("/cv-a4.pdf")} download>CV, A4</a>
         </p>
       </Section>
     </>

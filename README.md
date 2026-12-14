@@ -26,7 +26,7 @@ New `areas` become filter buttons automatically. If a required field is missing,
 
 - **Research:** add a file in `content/research/`. `status` is `published`, `preprint`, `submitted` or `ongoing`.
 - **Profile, experience, education, skills, contact:** `content/profile.yaml`.
-- **CV:** edit `cv/cv.tex`, run `python3 scripts/make-cv.py` (needs LaTeX, or compile it on overleaf.com), then commit `public/cv.pdf`. It does not update from `profile.yaml`.
+- **CV:** edit `cv/cv.tex`, run `python3 scripts/make-cv.py` (needs LaTeX, or compile it on overleaf.com), then commit `public/cv.pdf` (US letter) and `public/cv-a4.pdf` (Europe). It does not update from `profile.yaml`.
 
 ## Run it
 

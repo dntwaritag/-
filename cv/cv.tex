@@ -1,25 +1,31 @@
 % Public CV. Edit, then run: python3 scripts/make-cv.py  (or compile on Overleaf and save as public/cv.pdf).
 % This file and the PDF are public: keep phone numbers and private details out.
-\documentclass[10pt,letterpaper]{article}
+% US letter by default; make-cv.py also builds an A4 copy for Europe.
+\providecommand{\cvpaper}{letterpaper}
+\documentclass[10pt,\cvpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype}
 \usepackage[margin=0.8in,top=0.7in]{geometry}
-\usepackage{titlesec,enumitem}
+\usepackage{titlesec,enumitem,xcolor,needspace}
+\definecolor{accent}{HTML}{44533F}
 \usepackage[hidelinks,pdftitle={Denys Ntwaritaganzwa CV},pdfauthor={Denys Ntwaritaganzwa}]{hyperref}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\titleformat{\section}{\large\bfseries}{}{0pt}{\MakeUppercase}[\titlerule]
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{\MakeUppercase}[{\color{accent}\titlerule}]
+\hyphenpenalty=1000
 \titlespacing*{\section}{0pt}{9pt}{3pt}
 \setlist[itemize]{leftmargin=12pt,itemsep=0pt,topsep=3pt,parsep=0pt}
 \newcommand{\entry}[3]{\par\smallskip\textbf{#1}\hfill #2\par\textit{#3}\par}
 
 \begin{document}
-{\LARGE\bfseries Denys Ntwaritaganzwa}\par\smallskip
-Kigali, Rwanda $|$ \href{mailto:ntwaridenis@gmail.com}{ntwaridenis@gmail.com} $|$ \href{https://github.com/dntwaritag}{github.com/dntwaritag} $|$ \href{https://dntwaritag.github.io/-/}{dntwaritag.github.io/-}\par\smallskip
-\textbf{PhD applicant, Computer Engineering (machine learning on sensing and embedded systems)}
+{\Huge\bfseries Denys Ntwaritaganzwa}\par\vspace{5pt}
+{\bfseries\color{accent} PhD applicant, Computer Engineering (machine learning on sensing and embedded systems)}\par\vspace{3pt}
+Kigali, Rwanda $|$ \href{mailto:ntwaridenis@gmail.com}{ntwaridenis@gmail.com} $|$ \href{https://dntwaritag.github.io/-/}{dntwaritag.github.io/-}\par
+\href{https://github.com/dntwaritag}{github.com/dntwaritag} $|$ \href{https://www.linkedin.com/in/denys-n-901194230/}{linkedin.com/in/denys-n-901194230}
 
 \section{Profile}
-Engineer with a BSc (Hons) in Software Engineering (First Class Honours) and a BSc (Hons) in Physics, completing an MS in Engineering Artificial Intelligence. I build machine learning systems that take data from sensors and run as working services, with projects in soil quality monitoring, child health risk prediction and inference optimisation. I want to study how to make machine learning reliable and efficient on real hardware.
+Engineer with BSc (Hons) degrees in Software Engineering (First Class) and Physics, completing an MS in Engineering Artificial Intelligence at Carnegie Mellon University Africa. Builds machine learning systems that take data from sensors and run as working services, with projects in soil quality monitoring, child health risk prediction and inference optimisation.\par\smallskip
+\textbf{Research interest:} reliable and efficient machine learning on real hardware.
 
 \section{Education}
 \entry{MS, Engineering Artificial Intelligence}{August 2025 to expected May 2027}{Carnegie Mellon University Africa, Kigali, Rwanda}
@@ -36,16 +42,18 @@ Engineer with a BSc (Hons) in Software Engineering (First Class Honours) and a B
 \item Degree conferred October 2024. Final research project: spectral analysis (FFT) of geomagnetic field data from five African observatories.
 \end{itemize}
 
-\section{Projects}
+\section{Research and Projects}
 \par\textbf{SOSENS: machine learning for soil quality monitoring}\par\textit{Capstone project, African Leadership University}
 \begin{itemize}
-\item Built a Random Forest model for soil quality classification (216 configurations searched with 5 fold cross validation, 66.21 percent accuracy) and used SHAP to show that potassium, pH, phosphorus and nitrogen drive predictions.
-\item Built the pipeline around it: ESP32 sensor data ingestion, a FastAPI service, a PostgreSQL database and SMS delivery of advice to farmers.
+\item Built a Random Forest soil quality classifier reaching \textbf{66.21\% accuracy}, selected from 216 configurations with 5-fold cross-validation.
+\item Identified potassium, pH, phosphorus and nitrogen as the drivers of predictions using SHAP.
+\item Delivered the end-to-end pipeline: ESP32 sensor ingestion, FastAPI service, PostgreSQL database and SMS advice to farmers.
 \end{itemize}
 \textbf{Child stunting risk prediction}\par\textit{With Jean Gabriel Mpuhwezimana, DHS survey data}
 \begin{itemize}
-\item Trained XGBoost models on 75,593 records from 10 sub-Saharan countries (ROC AUC 0.777, recall 0.753), with SMOTE applied inside training folds and SHAP for explanations.
-\item Built a FastAPI service and an offline capable web app for the model.
+\item Trained XGBoost models on \textbf{75,593 records from 10 sub-Saharan countries} (ROC AUC 0.777, recall 0.753).
+\item Applied SMOTE inside training folds to avoid leakage, and explained predictions with SHAP.
+\item Served the model through a FastAPI service and an offline-capable web app.
 \end{itemize}
 \textbf{Inference optimisation benchmark for a vision language action model (SmolVLA)}\par\textit{Assessment project}
 \begin{itemize}
@@ -57,6 +65,7 @@ Engineer with a BSc (Hons) in Software Engineering (First Class Honours) and a B
 \begin{itemize}
 \item Full time training programme in data engineering, about six months.
 \end{itemize}
+\needspace{7\baselineskip}
 \entry{Education Office Intern}{May 2024 to February 2025}{USAID/Rwanda, Foreign National Internship Program}
 \begin{itemize}
 \item Wrote an Education Statistics Factsheet and a literature review of recent research in Rwanda's education sector, with recommendations for further studies.
@@ -72,7 +81,7 @@ Engineer with a BSc (Hons) in Software Engineering (First Class Honours) and a B
 \item African School of Fundamental Physics and Applications (ASP2024), Marrakesh, July 2024.
 \end{itemize}
 
-\section{Skills and Languages}
+\section{Technical Skills and Languages}
 \textbf{Machine learning:} Python, PyTorch, scikit-learn, XGBoost, SHAP, NumPy, pandas, OpenCV.\par
 \textbf{Systems and data:} FastAPI, PostgreSQL, SQL, Docker, Git and GitHub, GitHub Actions, Prometheus and Grafana, ESP32 and Arduino, Edge Impulse.\par
 \textbf{Languages:} Kinyarwanda (native). English, professional working proficiency.

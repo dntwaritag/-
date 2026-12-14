@@ -45,6 +45,12 @@ experience:
     dates: From June 2026
     points:
       - Full-time training programme in data engineering, about six months.
+  - role: Machine Learning Researcher and Developer
+    org: SoSens soil monitoring capstone, African Leadership University
+    dates: November 2024 to December 2025
+    points:
+      - Built sensor data ingestion with ESP32 and Arduino, a FastAPI service, a PostgreSQL database and SMS advice for farmers.
+      - Searched 216 random forest configurations with cross-validation and explained predictions with SHAP.
   - role: Education Office Intern
     org: USAID/Rwanda, Foreign National Internship Program
     dates: May 2024 to February 2025
@@ -52,6 +58,22 @@ experience:
       - Wrote an education statistics factsheet and a literature review of research in Rwanda's education sector.
       - Prepared an analysis of how education activities interact with climate shocks.
       - Coordinated events and served in the Youth Technical Working Group.
+  - role: Intern
+    org: Rwanda Meteorology Agency
+    dates: March to April 2024
+    points:
+      - Practical training in weather forecasting, climate modelling and environmental monitoring.
+  - role: Climate Advocate
+    org: FXB International (remote)
+    dates: January to May 2024
+    points:
+      - Supported climate research, documentation and programme evaluation with an international cohort.
+  - role: Customer Service Representative
+    org: WEC Tech Hub, Kigali
+    dates: April 2021 to November 2022
+  - role: Human Resource Manager
+    org: Asolat, Kigali
+    dates: March 2020 to March 2021
 
 leadership:
   - role: General Secretary
@@ -63,6 +85,12 @@ leadership:
   - role: Strategic Partnerships Development Manager
     org: AIESEC in Rwanda
     dates: September 2022 to August 2024
+  - role: Student Representative
+    org: University of Rwanda
+    dates: April 2021 to April 2024
+  - role: Member and technical support
+    org: ALU Robotics Club
+    dates: "2023"
 
 certifications:
   - AWS Certified Cloud Practitioner, October 2026
@@ -70,6 +98,13 @@ certifications:
   - Building Your Own Chatbot workshop, AIMS Research and Innovation Centre, January 2025
   - African School of Fundamental Physics and Applications, Marrakesh, July 2024
   - Train-the-Trainers scientific programme, LETI, Obninsk, 2025
+  - Tools for Data Science, IBM, June 2023
+  - Short courses in embedded systems, robotics and drones, networking and big data analytics, Afretec, 2023
+
+recognition:
+  - Certificate of Appreciation, U.S. Department of State, February 2025
+  - Certificate of Achievement, Carnegie Mellon University Africa, April 2025
+  - Certificate of Recognition, Finnish Meteorological Institute, November 2023
 
 skills:
   Machine learning: [Python, PyTorch, scikit-learn, XGBoost, SHAP, NumPy, pandas, OpenCV]

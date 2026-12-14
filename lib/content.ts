@@ -11,7 +11,7 @@ export const asset = (p: string) => (p.startsWith("/") ? basePath + p : p);
 export type Role = { role: string; org: string; dates: string; points?: string[] };
 export type Profile = {
   name: string; title: string; statement: string; location: string; email: string;
-  github: string; linkedin: string; siteUrl: string; about: string[]; interests: string[]; now: string[]; certifications: string[];
+  github: string; linkedin: string; siteUrl: string; about: string[]; interests: string[]; now: string[]; certifications: string[]; recognition: string[];
   education: { school: string; degree: string; dates: string; note: string }[];
   experience: Role[]; leadership: Role[]; skills: Record<string, string[]>; languages: string[];
 };
