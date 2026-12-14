@@ -13,3 +13,7 @@ Source: One Page Love. I looked at 18 thumbnails from its portfolio gallery and 
 Gallery thumbnails reviewed: April Leihuanani Evangelista, Protip Marketing, Tiago Fragoso, Tiny Computer Co., Ayush Halder, Samuel Raikkonen, Tiffany Devos, Teardwn, Specia1ne, Robert Feasley, Adam Ho, Amanda Guo, Luis Kantor, Mammut Studios, OhhMyDesign, SimpleSketche, Marina Rachello, George Wood.
 
 Direction: a dark editorial page in your suggested palette, Instrument Sans with IBM Plex Mono, and one signature element, a live field-line drawing that points to the physics background. No layout, text or asset was copied.
+
+## Second pass: light editorial system
+
+Warm ivory, beige and silver carry most of the page; graphite (projects) and charcoal (contact) give contrast; olive and bronze are accents only. Instrument Serif for headings, Geist for text. Slate and bronze are darkened where used for text. Tokens are at the top of `app/globals.css`. No dark mode: the light and dark sections already do that work.

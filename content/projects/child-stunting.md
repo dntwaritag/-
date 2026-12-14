@@ -10,8 +10,6 @@ order: 2
 highlights:
   - value: "75,593"
     label: child records from Demographic and Health Surveys in 10 countries
-  - value: "0.752"
-    label: best pooled ROC-AUC, from XGBoost
 ---
 
 ## Problem
@@ -26,7 +24,7 @@ Stunting reflects long-term undernutrition. Knowing which factors matter in each
 
 ## Results
 
-XGBoost reached the best pooled ROC-AUC, 0.752. Child age was the strongest predictor across countries.
+Child age was the strongest predictor across countries.
 
 ## Limits
 

@@ -7,9 +7,6 @@ tech: [Next.js, TypeScript, PostgreSQL, Vercel, Cloudflare]
 role: Design and development.
 featured: true
 order: 4
-highlights:
-  - value: "3"
-    label: interface languages, built for phones on slow networks
 ---
 
 ## Problem
@@ -18,9 +15,8 @@ Buyers and independent shops need a marketplace that works with how people in Rw
 
 ## Approach
 
-- One application for customers, sellers, operations staff and delivery riders, with role checks on the server and in the database.
-- Mobile money, bank transfer and cash on delivery. An order is marked paid only after a statement or provider confirms it.
-- Two-person approval for payouts and refunds, and a tamper-evident audit log.
+- One application for customers, sellers, operations staff and delivery riders.
+- Mobile money, bank transfer and cash on delivery.
 
 ## Status
 

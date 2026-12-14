@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-type Item = { slug: string; title: string; summary: string; year: number; areas: string[]; tech: string[]; repo?: string; demo?: string };
+type Item = { slug: string; title: string; summary: string; year?: number; areas: string[]; tech: string[]; repo?: string; demo?: string };
 
 export default function ProjectList({ items }: { items: Item[] }) {
   const [area, setArea] = useState("All");

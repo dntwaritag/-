@@ -1,17 +1,21 @@
 import fs from "node:fs";
 import path from "node:path";
 import Link from "next/link";
+import Email from "../components/Email";
 import Field from "../components/Field";
+import Icon from "../components/Icon";
 import ProjectList from "../components/ProjectList";
 import { asset, getProjects, getResearch, profile, type Role } from "../lib/content";
 
 const statusText = { published: "Published", preprint: "Preprint", submitted: "Submitted manuscript", ongoing: "Ongoing research", study: "Research study" };
 
-function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+function Section({ id, title, tone, children }: { id: string; title: string; tone: string; children: React.ReactNode }) {
   return (
-    <section id={id} className="wrap section" aria-labelledby={`${id}-h`}>
-      <h2 id={`${id}-h`}>{title}</h2>
-      <div>{children}</div>
+    <section id={id} className={`band ${tone}`} aria-labelledby={`${id}-h`}>
+      <div className="wrap section">
+        <h2 id={`${id}-h`}>{title}</h2>
+        <div>{children}</div>
+      </div>
     </section>
   );
 }
@@ -48,20 +52,20 @@ export default function Home() {
           <ul className="now">{profile.now.map((n) => <li key={n}>{n}</li>)}</ul>
           <p className="cta">
             <a className="button primary" href="#projects">Explore my work</a>
-            <a className="button" href={asset("/cv.pdf")} download>Download CV</a>
+            <a className="button olive" href={asset("/cv.pdf")} download>Download CV</a>
             <a className="button" href="#contact">Get in touch</a>
           </p>
         </div>
         {fs.existsSync(path.join(process.cwd(), "public/photo.jpg")) ? <img className="photo" src={asset("/photo.jpg")} alt={profile.name} /> : <Field />}
       </div>
 
-      <Section id="about" title="About">
+      <Section id="about" title="About" tone="beige paper-grain">
         <div className="lede">{profile.about.map((p) => <p key={p}>{p}</p>)}</div>
       </Section>
 
-      <Section id="research" title="Research">
+      <Section id="research" title="Research" tone="silver">
         {research.map((r) => (
-          <article key={r.slug} className="paper">
+          <article key={r.slug} className="paper card">
             <p className="status">{statusText[r.status]}{r.venue ? `, ${r.venue}` : ""}{r.date ? `. ${r.date}` : ""}</p>
             <h3>{r.title}</h3>
             <div className="prose" dangerouslySetInnerHTML={{ __html: r.html }} />
@@ -75,9 +79,9 @@ export default function Home() {
         <ul className="plain two">{profile.interests.map((i) => <li key={i}>{i}</li>)}</ul>
       </Section>
 
-      <Section id="projects" title="Projects">
+      <Section id="projects" title="Projects" tone="graphite">
         {featured.map((p) => (
-          <article key={p.slug} className="case">
+          <article key={p.slug} className="case card">
             <div>
               <h3><Link href={`/projects/${p.slug}/`}>{p.title}</Link></h3>
               <p>{p.summary}</p>
@@ -105,27 +109,29 @@ export default function Home() {
         )}
       </Section>
 
-      <Section id="experience" title="Experience">
+      <Section id="experience" title="Experience" tone="ivory">
         <Roles items={profile.experience} />
         <h3 className="sub">Education</h3>
         <Roles items={profile.education.map((e) => ({ role: e.degree, org: e.school, dates: e.dates, points: [e.note] }))} />
-        <h3 className="sub">Technical expertise</h3>
+      </Section>
+
+      <Section id="expertise" title="Expertise" tone="silver">
         <dl className="skills">
           {Object.entries(profile.skills).map(([group, list]) => (
-            <div key={group}><dt>{group}</dt><dd>{list.join(", ")}</dd></div>
+            <div key={group} className="card"><dt><Icon name={group} />{group}</dt><dd>{list.join(", ")}</dd></div>
           ))}
         </dl>
-        <h3 className="sub">Certifications</h3>
+        <h3 className="sub">Certifications and training</h3>
         <ul className="plain">{profile.certifications.map((c) => <li key={c}>{c}</li>)}</ul>
-        <h3 className="sub">Leadership and training</h3>
+        <h3 className="sub">Leadership</h3>
         <Roles items={profile.leadership} />
         <h3 className="sub">Languages</h3>
         <p>{profile.languages.join(", ")}</p>
       </Section>
 
-      <Section id="contact" title="Contact">
+      <Section id="contact" title="Contact" tone="charcoal">
         <p className="big">I welcome conversations about research positions, PhD supervision, engineering roles and collaboration.</p>
-        <p><a className="mail" href={`mailto:${profile.email}`}>{profile.email}</a></p>
+        <p><Email className="mail" user={profile.email.split("@")[0]} domain={profile.email.split("@")[1]} /></p>
         <p className="actions">
           <a href={profile.github}>GitHub</a>
           <a href={profile.linkedin}>LinkedIn</a>

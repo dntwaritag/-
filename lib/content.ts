@@ -21,7 +21,7 @@ export const profile: Profile = YAML.parse(fs.readFileSync(path.join(root, "cont
 if (process.env.SITE_URL) profile.siteUrl = process.env.SITE_URL;
 
 export type Project = {
-  slug: string; title: string; summary: string; year: number; areas: string[]; tech: string[];
+  slug: string; title: string; summary: string; year?: number; areas: string[]; tech: string[];
   role?: string; repo?: string; demo?: string; featured: boolean; order: number;
   image?: string; imageAlt?: string; highlights: { value: string; label: string }[]; html: string;
 };
@@ -57,7 +57,7 @@ function need(file: string, data: Record<string, unknown>, keys: string[]) {
 export function getProjects(): Project[] {
   return read("projects")
     .map(({ file, slug, data, content }) => {
-      need(file, data, ["title", "summary", "year", "areas", "tech"]);
+      need(file, data, ["title", "summary", "areas", "tech"]);
       for (const key of ["areas", "tech"]) {
         if (!Array.isArray(data[key])) throw new Error(`${file}: write "${key}" as a list, for example [Python, SQL].`);
       }
@@ -73,7 +73,7 @@ export function getProjects(): Project[] {
         html: render(content),
       };
     })
-    .sort((a, b) => a.order - b.order || b.year - a.year);
+    .sort((a, b) => a.order - b.order || (b.year ?? 0) - (a.year ?? 0));
 }
 
 export function getResearch(): Research[] {

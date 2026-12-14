@@ -33,7 +33,7 @@ export default async function CaseStudy({ params }: Props) {
       <dl className="meta">
         {p.role && <div><dt>My contribution</dt><dd>{p.role}</dd></div>}
         <div><dt>Technologies</dt><dd>{p.tech.join(", ")}</dd></div>
-        <div><dt>Year</dt><dd>{p.year}</dd></div>
+        {p.year && <div><dt>Year</dt><dd>{p.year}</dd></div>}
       </dl>
       <p className="cta">
         {p.repo && <a className="button primary" href={p.repo}>View code on GitHub</a>}

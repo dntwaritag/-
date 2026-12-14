@@ -39,16 +39,16 @@ export default function Field() {
           ctx.lineTo(x, y);
           if (Math.hypot(x - charges[1].x, y - charges[1].y) < 7 || x < -w || x > 2 * w || y < -h || y > 2 * h) break;
         }
-        ctx.strokeStyle = i % 5 === 0 ? "rgba(113,199,178,0.9)" : "rgba(160,170,182,0.34)";
+        ctx.strokeStyle = i % 5 === 0 ? "rgba(89,107,83,0.95)" : "rgba(48,50,54,0.3)";
         ctx.lineWidth = 1;
         ctx.stroke();
       }
       for (const c of charges) {
         ctx.beginPath();
         ctx.arc(c.x, c.y, 6, 0, Math.PI * 2);
-        ctx.fillStyle = c.q > 0 ? "#71C7B2" : "#101317";
+        ctx.fillStyle = c.q > 0 ? "#303236" : "#F5F2EB";
         ctx.fill();
-        ctx.strokeStyle = "#71C7B2";
+        ctx.strokeStyle = c.q > 0 ? "#303236" : "#8A6A43";
         ctx.lineWidth = 1.5;
         ctx.stroke();
       }

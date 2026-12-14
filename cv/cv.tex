@@ -1,0 +1,79 @@
+% Public CV. Edit, then run: python3 scripts/make-cv.py  (or compile on Overleaf and save as public/cv.pdf).
+% This file and the PDF are public: keep phone numbers and private details out.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.8in,top=0.7in]{geometry}
+\usepackage{titlesec,enumitem}
+\usepackage[hidelinks,pdftitle={Denys Ntwaritaganzwa CV},pdfauthor={Denys Ntwaritaganzwa}]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{\MakeUppercase}[\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{3pt}
+\setlist[itemize]{leftmargin=12pt,itemsep=0pt,topsep=3pt,parsep=0pt}
+\newcommand{\entry}[3]{\par\smallskip\textbf{#1}\hfill #2\par\textit{#3}\par}
+
+\begin{document}
+{\LARGE\bfseries Denys Ntwaritaganzwa}\par\smallskip
+Kigali, Rwanda $|$ \href{mailto:ntwaridenis@gmail.com}{ntwaridenis@gmail.com} $|$ \href{https://github.com/dntwaritag}{github.com/dntwaritag} $|$ \href{https://dntwaritag.github.io/-/}{dntwaritag.github.io/-}\par\smallskip
+\textbf{PhD applicant, Computer Engineering (machine learning on sensing and embedded systems)}
+
+\section{Profile}
+Engineer with a BSc (Hons) in Software Engineering (First Class Honours) and a BSc (Hons) in Physics, completing an MS in Engineering Artificial Intelligence. I build machine learning systems that take data from sensors and run as working services, with projects in soil quality monitoring, child health risk prediction and inference optimisation. I want to study how to make machine learning reliable and efficient on real hardware.
+
+\section{Education}
+\entry{MS, Engineering Artificial Intelligence}{August 2025 to expected May 2027}{Carnegie Mellon University Africa, Kigali, Rwanda}
+\begin{itemize}
+\item In progress. Courses include Data Inference and Applied Machine Learning, Applied Stochastic Processes, Introduction to Machine Learning for Engineers, Mobile Data Analytics, and Methods and Tools for AIOps.
+\end{itemize}
+\entry{BSc (Hons), Software Engineering, First Class Honours}{January 2023 to July 2026}{African Leadership University, Kigali, Rwanda}
+\begin{itemize}
+\item Courses include Mathematics for Machine Learning, Introduction to Machine Learning, Machine Learning Pipeline, and Machine Learning Techniques I and II.
+\item Capstone: SOSENS, a soil quality monitoring system (see Projects).
+\end{itemize}
+\entry{BSc (Hons), Physics (Atmospheric and Climate Science)}{April 2021 to June 2024}{University of Rwanda, College of Science and Technology}
+\begin{itemize}
+\item Degree conferred October 2024. Final research project: spectral analysis (FFT) of geomagnetic field data from five African observatories.
+\end{itemize}
+
+\section{Projects}
+\par\textbf{SOSENS: machine learning for soil quality monitoring}\par\textit{Capstone project, African Leadership University}
+\begin{itemize}
+\item Built a Random Forest model for soil quality classification (216 configurations searched with 5 fold cross validation, 66.21 percent accuracy) and used SHAP to show that potassium, pH, phosphorus and nitrogen drive predictions.
+\item Built the pipeline around it: ESP32 sensor data ingestion, a FastAPI service, a PostgreSQL database and SMS delivery of advice to farmers.
+\end{itemize}
+\textbf{Child stunting risk prediction}\par\textit{With Jean Gabriel Mpuhwezimana, DHS survey data}
+\begin{itemize}
+\item Trained XGBoost models on 75,593 records from 10 sub-Saharan countries (ROC AUC 0.777, recall 0.753), with SMOTE applied inside training folds and SHAP for explanations.
+\item Built a FastAPI service and an offline capable web app for the model.
+\end{itemize}
+\textbf{Inference optimisation benchmark for a vision language action model (SmolVLA)}\par\textit{Assessment project}
+\begin{itemize}
+\item Measured the effect of BF16 autocast, torch.compile and key value cache reuse on inference time.
+\end{itemize}
+
+\section{Experience}
+\entry{Data Engineering Apprentice}{from June 2026}{AmaliTech Apprenticeship Programme, Kigali, Rwanda}
+\begin{itemize}
+\item Full time training programme in data engineering, about six months.
+\end{itemize}
+\entry{Education Office Intern}{May 2024 to February 2025}{USAID/Rwanda, Foreign National Internship Program}
+\begin{itemize}
+\item Wrote an Education Statistics Factsheet and a literature review of recent research in Rwanda's education sector, with recommendations for further studies.
+\item Prepared an Education Climate Analysis of how education activities interact with climate shocks.
+\item Coordinated events, including schedules, participant surveys, exhibits and group travel, and served in the Youth Technical Working Group.
+\end{itemize}
+
+\section{Certifications and Training}
+\begin{itemize}
+\item AWS Certified Cloud Practitioner (CLF-C02), October 2026, valid to October 2029.
+\item Kubernetes and Cloud Native Associate (KCNA), Cloud Native Computing Foundation, August 2025.
+\item Building Your Own Chatbot Workshop, AIMS Research and Innovation Centre, January 2025.
+\item African School of Fundamental Physics and Applications (ASP2024), Marrakesh, July 2024.
+\end{itemize}
+
+\section{Skills and Languages}
+\textbf{Machine learning:} Python, PyTorch, scikit-learn, XGBoost, SHAP, NumPy, pandas, OpenCV.\par
+\textbf{Systems and data:} FastAPI, PostgreSQL, SQL, Docker, Git and GitHub, GitHub Actions, Prometheus and Grafana, ESP32 and Arduino, Edge Impulse.\par
+\textbf{Languages:} Kinyarwanda (native). English, professional working proficiency.
+\end{document}

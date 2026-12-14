@@ -1,5 +1,7 @@
 # Denys Ntwaritaganzwa, portfolio website
 
+**Live site: https://dntwaritag.github.io/-/**
+
 Next.js static site. All text lives in `content/`, so you rarely touch code.
 
 ## Add a new project
@@ -10,7 +12,7 @@ Next.js static site. All text lives in `content/`, so you rarely touch code.
 
 | Field | What it does |
 |---|---|
-| `title`, `summary`, `year`, `areas`, `tech` | Required |
+| `title`, `summary`, `areas`, `tech` | Required (`year` is optional) |
 | `featured: true` | Large entry with its own case study page, built from the text below the header |
 | `order` | Lower numbers appear first |
 | `repo`, `demo` | Links, leave `""` to hide |
@@ -24,7 +26,7 @@ New `areas` become filter buttons automatically. If a required field is missing,
 
 - **Research:** add a file in `content/research/`. `status` is `published`, `preprint`, `submitted` or `ongoing`.
 - **Profile, experience, education, skills, contact:** `content/profile.yaml`.
-- **CV:** `pip install reportlab pyyaml`, then `python3 scripts/make-cv.py`, then commit `public/cv.pdf`. It does not update on its own.
+- **CV:** edit `cv/cv.tex`, run `python3 scripts/make-cv.py` (needs LaTeX, or compile it on overleaf.com), then commit `public/cv.pdf`. It does not update from `profile.yaml`.
 
 ## Run it
 
@@ -34,17 +36,12 @@ Needs Node 20.9 or newer.
     npm run dev        # http://localhost:3000
     npm run build      # static site in out/
 
-## Deploy (GitHub Pages, free)
+## Deploy
 
-0. First time only, put the deploy workflow in place (it is kept in `docs/` until you move it):
-
-       mkdir -p .github/workflows && mv docs/github-pages-workflow.yml .github/workflows/deploy.yml
-
-1. The repository must be **public**. Naming it `dntwaritag.github.io` gives the address https://dntwaritag.github.io; any other name gives https://dntwaritag.github.io/name/.
-2. Commit and push to `main`.
-3. On GitHub: **Settings > Pages > Source: GitHub Actions**.
-4. **Actions** tab: open "Deploy site" and use *Run workflow* if it has not already run.
-
-Every later push to `main` updates the site. The address and link previews are set automatically.
+Hosted free on GitHub Pages from this repository. Every push to `main` rebuilds and publishes it (`.github/workflows/deploy.yml`).
 
 **Custom domain:** Settings > Pages > Custom domain, add the DNS records GitHub shows at your registrar, then tick *Enforce HTTPS* and run the workflow once more.
+
+## This repository is public
+
+Do not commit phone numbers, ID numbers, passwords, tokens or unpublished research details.

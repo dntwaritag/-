@@ -7,6 +7,8 @@ tech: [ESP32, Arduino, scikit-learn, SHAP, FastAPI, PostgreSQL, React]
 role: Built the machine learning pipeline, inference service and application.
 repo: https://github.com/dntwaritag/SoSens
 featured: true
+image: /figures/sosens-importance.webp
+imageAlt: Bar chart of random forest feature importances, led by potassium, pH, phosphorus and nitrogen.
 order: 3
 draft: false
 highlights:
